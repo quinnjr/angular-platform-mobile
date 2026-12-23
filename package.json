@@ -73,7 +73,7 @@
     "commander": "^15.0.0",
     "fast-xml-parser": "^5.12.1",
     "fs-extra": "^11.2.0",
-    "plist": "^5.0.0",
+    "plist": "^5.0.1",
     "websocket": "^1.0.34"
   },
   "devDependencies": {
