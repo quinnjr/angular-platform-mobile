@@ -43,7 +43,7 @@ export class LinkingService implements OnDestroy {
     try {
       const url = await this.bridgeService.request<string | null>('getInitialURL', {});
       this.initialUrl$.next(url);
-    } catch (error) {
+    } catch {
       console.warn('[LinkingService] Failed to get initial URL');
     }
 
