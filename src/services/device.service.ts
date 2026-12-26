@@ -259,7 +259,7 @@ export class DeviceService implements OnDestroy {
       const dims = await this.bridgeService.request<Dimensions>('getDimensions', {});
       this.dimensions$.next(dims);
       this.updateOrientation(dims.window.width, dims.window.height);
-    } catch (error) {
+    } catch {
       console.warn('[DeviceService] Failed to get initial dimensions');
     }
 
