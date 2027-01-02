@@ -12,7 +12,7 @@
 const { Command } = require('commander');
 const path = require('path');
 const fs = require('fs-extra');
-const chalk = require('chalk');
+const chalk = require('chalk').default;
 
 const program = new Command();
 

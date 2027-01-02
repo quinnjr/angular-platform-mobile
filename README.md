@@ -402,7 +402,7 @@ my-app/
 
 ## 📋 Requirements
 
-- **Node.js** 18+
+- **Node.js** 22.12+
 - **Angular** 18+
 - **TypeScript** 5.3+
 
