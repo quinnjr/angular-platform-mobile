@@ -34,7 +34,7 @@ This project and everyone participating in it is governed by our commitment to p
 
 ### Prerequisites
 
-- Node.js 18+
+- Node.js 22.12+
 - pnpm 8+ (we use pnpm, not npm or yarn)
 - TypeScript 5.3+
 

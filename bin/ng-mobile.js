@@ -8,7 +8,7 @@
  */
 
 const { Command } = require('commander');
-const chalk = require('chalk');
+const chalk = require('chalk').default;
 const fs = require('fs-extra');
 const path = require('path');
 const { execSync, spawn } = require('child_process');
